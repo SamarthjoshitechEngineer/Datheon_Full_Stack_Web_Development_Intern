@@ -11,10 +11,13 @@ A personal portfolio showcasing my skills and projects.
 A browser-based calculator supporting basic arithmetic, square roots,
 and exponentiation.
 
+### Weather app
+professional weather map which predicts the accurate weather conditions and Five Day forecast.
 ## Technologies
 - HTML
 - CSS
 - JavaScript
+- API Integration(Open weather map)
 
 ## Run locally
 1. Clone or download this repository.
