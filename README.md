@@ -13,6 +13,18 @@ and exponentiation.
 
 ### Weather app
 professional weather map which predicts the accurate weather conditions and Five Day forecast.
+
+# TaskBuilder — Task Management & Productivity Tracker
+
+A responsive task management application developed as part of my **Datheon internship**.
+
+TaskBuilder helps users organize their work, manage deadlines, and track progress through a clean, account-based workspace. The application combines a Java backend, SQLite persistence, and a responsive web interface.
+
+> **Project context:** An internship learning project, not an official Datheon product.
+
+## Overview
+The project demonstrates practical implementation of task CRUD operations, user authentication, relational database persistence, and frontend–backend integration.
+
 ## Technologies
 - HTML
 - CSS
